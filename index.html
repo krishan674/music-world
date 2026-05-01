@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Music App</title>
+
+<style>
+body { background:#000; color:white; text-align:center; font-family:Arial; }
+.song { padding:15px; border-bottom:1px solid #333; cursor:pointer; }
+.song:hover { background:#222; }
+iframe { width:100%; height:200px; margin-top:10px; }
+</style>
+</head>
+
+<body>
+
+<h2>🎧 Online Music App</h2>
+
+<div class="song" onclick="play('dQw4w9WgXcQ')">Song 1</div>
+<div class="song" onclick="play('3JZ_D3ELwOQ')">Song 2</div>
+
+<div id="player"></div>
+
+<script>
+function play(id){
+  document.getElementById("player").innerHTML =
+  `<iframe src="https://www.youtube.com/embed/${id}" 
+  frameborder="0" allowfullscreen></iframe>`;
+}
+</script>
+
+</body>
+</html>
